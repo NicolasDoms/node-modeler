@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>node-modeler</title>
+    <script type="module" crossorigin src="/node-modeler/assets/index-BcfgdXs6.js"></script>
+    <link rel="stylesheet" crossorigin href="/node-modeler/assets/index-DT1wWpyM.css">
+  </head>
+  <body>
+    <div id="app">
+      <header id="menubar">
+        <span class="app-title">node-modeler</span>
+        <input id="model-name" type="text" class="doc-name" placeholder="Untitled" spellcheck="false" title="Name of this model — used as the filename when saving (FR-067)" />
+        <div class="menu-group" id="file-group">
+          <button data-action="new">New</button>
+          <button data-action="open">Open</button>
+          <button data-action="save">Save</button>
+          <button data-action="close">Close</button>
+          <button data-action="export-csv" id="btn-export-csv" disabled title="Download a CSV file for every csv node in the model (enabled once a run result exists — FR-050)">Export CSV</button>
+        </div>
+        <div class="menu-group">
+          <button data-action="undo" id="btn-undo" title="Ctrl+Z">Undo</button>
+          <button data-action="redo" id="btn-redo" title="Ctrl+Shift+Z">Redo</button>
+        </div>
+        <details class="menu-dropdown" id="view-menu">
+          <summary>View ▾</summary>
+          <div class="menu-body">
+            <button class="menu-action" data-action="fit-all">Fit all nodes</button>
+            <button class="menu-action" data-action="reset-zoom">Reset zoom</button>
+            <button class="menu-action" data-action="graphs-large" title="Show all plots in the large overlay view">Focus graphs</button>
+          </div>
+        </details>
+        <details class="menu-dropdown" id="settings-menu">
+          <summary>Settings ▾</summary>
+          <div class="menu-body">
+            <div class="menu-title">Node colors</div>
+            <label class="menu-option">
+              <input type="radio" name="node-colors" value="header" checked /> Header only
+            </label>
+            <label class="menu-option">
+              <input type="radio" name="node-colors" value="full" /> Fully colored
+            </label>
+            <div class="menu-title">Layout</div>
+            <label class="menu-option" title="Keep the layout tidy: minimum node spacing when placing nodes, and wires routed around nodes they would cross (FR-062/063/064)">
+              <input type="checkbox" id="tidy-mode" checked /> Tidy layout
+            </label>
+            <div class="menu-title">Theme</div>
+            <label class="menu-option" title="Switch the editor to the dark color scheme (FR-065)">
+              <input type="checkbox" id="theme-dark" /> Dark mode
+            </label>
+          </div>
+        </details>
+        <span class="spacer"></span>
+        <a id="version-label" href="https://github.com/NicolasDoms/node-modeler/tags" target="_blank" rel="noopener" title="Version — view the changelog on GitHub">v?</a>
+      </header>
+      <main id="main">
+        <aside id="left-panel" class="panel">
+          <div class="panel-section" id="library-section">
+            <div class="panel-header" data-collapse="library-body">
+              <span>Node library</span><span class="chevron">▾</span>
+            </div>
+            <div class="panel-body" id="library-body">
+              <div id="library"></div>
+            </div>
+          </div>
+          <div class="panel-section" id="properties-section">
+            <div class="panel-header" data-collapse="properties-body">
+              <span>Properties</span><span class="chevron">▾</span>
+            </div>
+            <div class="panel-body" id="properties-body">
+              <div id="properties"><p class="hint">Select a node or connection…</p></div>
+            </div>
+          </div>
+        </aside>
+        <div id="canvas-wrap">
+          <svg id="canvas" xmlns="http://www.w3.org/2000/svg"></svg>
+        </div>
+        <aside id="right-panel" class="panel">
+          <div class="panel-section">
+            <div class="panel-header" data-collapse="graphs-body">
+              <span>Graphs</span>
+              <span class="header-controls">
+                <button id="graphs-enlarge" title="Focus graphs — show all plots in the large view">⤢</button>
+                <span class="chevron">▾</span>
+              </span>
+            </div>
+            <div class="panel-body" id="graphs-body">
+              <div id="graphs"><p class="hint">Run a simulation to see plots of your plot nodes.</p></div>
+            </div>
+          </div>
+        </aside>
+        <div id="graphs-overlay" class="hidden">
+          <div class="overlay-header">
+            <span class="overlay-title">Graphs</span>
+            <button id="graphs-dock">Return</button>
+          </div>
+          <div id="graphs-large-body"></div>
+        </div>
+      </main>
+      <footer id="simbar">
+        <!-- bottom transport (FR-066): run parameters on the left, the
+             run itself on the right — the menu bar keeps only document
+             commands; stays visible under the large graphs overlay -->
+        <label class="sim-label">step
+          <input id="time-step" type="number" min="0.000001" step="any" value="1" />
+          <select id="time-unit" class="sim-select">
+            <option value="ms">ms</option>
+            <option value="s" selected>s</option>
+            <option value="min">min</option>
+            <option value="h">h</option>
+            <option value="d">d</option>
+          </select>
+        </label>
+        <label class="sim-label">duration
+          <input id="sim-duration" type="number" min="0.000001" step="any" value="100" />
+          <span id="duration-unit" class="sim-unit">s</span>
+        </label>
+        <div class="spacer"></div>
+        <span id="sim-status" class="sim-status" hidden></span>
+        <label class="sim-label" title="Begin playback at this tick instead of 0 — the ticks before it are computed instantly, not watched (FR-068)">
+          <input type="checkbox" id="start-at" /> start at tick
+          <input id="start-tick" type="number" min="0" step="1" value="100" disabled />
+        </label>
+        <select id="anim-speed" class="sim-select" title="Animation speed (ticks per second)">
+          <option value="1" selected>1 tick/s</option>
+          <option value="2">2 ticks/s</option>
+          <option value="5">5 ticks/s</option>
+          <option value="10">10 ticks/s</option>
+          <option value="20">20 ticks/s</option>
+          <option value="50">50 ticks/s</option>
+          <option value="100">100 ticks/s</option>
+          <option value="200">200 ticks/s</option>
+          <option value="500">500 ticks/s</option>
+        </select>
+        <button id="btn-animate" class="primary" title="Run the simulation tick by tick, with live node values (FR-045)">⏵ Animate</button>
+        <span id="anim-status" class="anim-status"></span>
+        <div class="menu-group" id="transport">
+          <button id="btn-anim-toggle" disabled title="Pause / resume the animated run">⏸</button>
+          <button id="btn-anim-step" title="Advance one tick — starts a fresh stepwise (paused) run if none is active or the last one finished (FR-045/068)">⏭ Step</button>
+          <button id="btn-anim-stop" disabled title="Stop watching — the plots revert to the full reactive result (FR-066)">⏹</button>
+        </div>
+      </footer>
+    </div>
+    <input type="file" id="file-input" accept=".json,application/json" hidden />
+    <!-- version label (FR-083): set from package.json by version.ts; links
+         to the artifact repo's tags page — the changelog lives on
+         GitHub (CHANGELOG.md + vX.Y.Z tags shipped at deploy), in-app -->
+  </body>
+</html>
