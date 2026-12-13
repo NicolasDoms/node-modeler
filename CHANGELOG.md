@@ -1,0 +1,106 @@
+# Changelog
+
+One section per released version, newest first. Entries are
+**minimal**: a user reads and understands what changed in under a
+minute — short plain-language bullets, no sub-clauses. Scheme:
+**x.y.z** (pre-1.0: `0.x.y`), always written with all three
+numbers.
+
+This file ships to the public repository as `CHANGELOG.md` when a
+version is deployed (the protocol lives in the source repo's
+AGENTS.md). Keep entries link-free plain markdown — headings,
+`-` bullets and paragraphs (this renders on GitHub, not through a
+custom renderer).
+
+## v0.4.0 — 2026-12-13
+
+- **New — integrator node**: true ∫u dt over simulated time —
+  velocity to position, rate to total. The differentiator's exact
+  inverse; m/s in → m out automatically.
+- **New — unit names on wires**: a quantity wire shows its unit
+  (m, EUR, m·s) as a small label right on the wire.
+- **New — dynamic sum and multiply**: both fold any number of
+  input ports (two by default, more via the properties panel or the
+  new ⊕ button). Unconnected inputs are no-ops — sum adds 0,
+  multiply multiplies by 1.
+- **New — canvas ⊕ button**: every node that accepts more inputs
+  carries a small ⊕ on its bottom edge that adds an input port
+  in place.
+- **Changed — toolbox regrouping**: the former State group is now
+  **Dynamics** — accumulator, buffer, differentiator, integrator,
+  ramp limiter, the time-domain family.
+- **Changed — min and max merged** into one **min-max** node; the
+  mode option picks the side.
+- **Breaking**: saved models using the old `min` / `max` node types
+  no longer load — use min-max instead. Also, an unconnected
+  multiply input now multiplies by 1 instead of zeroing the output.
+
+## v0.3.1 — 2026-12-12
+
+- **Fixed**: feedback loops through the accumulator no longer fail
+  to connect when the loop carries a unit — the dimensional check
+  falsely saw a unit mismatch where there was none.
+- **New**: the simulation time unit dropdown now offers months
+  (`mo`) and years (`y`) alongside ms, s, min, h and d. A month
+  counts as 30 days and a year as 365 days.
+
+## v0.3.0 — 2026-12-12
+
+- **Rename**: the *integrator* node is now the **accumulator** — it
+  adds up its inputs per tick, it does not integrate over simulated
+  time, and the old name promised that. Models saved with the old
+  node name will not load. A true integrate-over-time node is
+  planned under the old name.
+- **Self-healing wires**: an edit that invalidates existing wires
+  (deleting an upstream wire, changing an attached unit) now
+  automatically drops the conflicting wires instead of leaving the
+  model in an error state. The first connected input decides what
+  stays; one undo restores your edit and the automatic fix
+  together.
+- Unit-mismatch errors are readable when one side carries no unit
+  ("cannot combine m with a unitless signal"), and the full
+  message appears on hover over the status bar.
+
+## v0.2.0 — 2026-12-12
+
+- **Custom units**: the Attach Units node now accepts any unit name
+  you type — cars, €, people — not just the SI bases. Each name
+  becomes its own dimension: cars ÷ s reads as cars/s, and
+  cars + people is rejected just like meters + seconds. The
+  unit picker suggests the SI bases plus the names your model
+  already uses.
+- **New look for unit-carrying wires**: a unit wire is now a teal
+  wire wearing a dashed orange jacket (the sockets show a teal
+  center with an orange border). In dark mode, wires glow softly in
+  their own color and unit wires glow orange. Selecting a wire
+  turns every part of it blue.
+- **Plot improvements**: the y-axis unit is now a rotated title to
+  the left of the axis instead of text inside the plot; the XY
+  chart follows.
+- **Clearer sockets**: once one input of a plot, sum, compare or
+  other combining node carries a unit, its other (unconnected)
+  inputs show the unit color they now require.
+
+## v0.1.2 — 2026-12-12
+
+- The changelog now lives on GitHub: the version label at the top
+  right links to the repository's releases page.
+
+## v0.1.1 — 2026-12-12
+
+- Changelog bullets written across several lines no longer break
+  out of the list — the tail text used to start at the far left.
+- The bullet indent now scales with your text size.
+
+## v0.1.0 — 2026-12-12
+
+- New **Attach Units** / **Strip Units** nodes: give a signal a
+  physical unit (m, kg, s, …) and take it off again.
+- Combining nodes check units — meters + seconds is rejected with a
+  clear message instead of a nonsense result.
+- Unit-carrying wires are **violet**; the unit shows in plots (y-axis
+  and legend), tooltips, CSV headers and live readouts.
+- New **Physical** category in the toolbox (time-step, attach units,
+  strip units).
+- The app version now shows top-right; click it to read this
+  changelog.
