@@ -1,0 +1,1218 @@
+{
+  "nodes": [
+    {
+      "id": "state-imrzhn",
+      "type": "state",
+      "position": {
+        "x": 325,
+        "y": 58
+      },
+      "name": "waiting",
+      "frameId": "frame-hcs3ss"
+    },
+    {
+      "id": "start-xh7yhz",
+      "type": "start",
+      "position": {
+        "x": -245.36697744825506,
+        "y": 67.34004950025701
+      },
+      "name": "job",
+      "frameId": "frame-hcs3ss"
+    },
+    {
+      "id": "state-g5uncy",
+      "type": "state",
+      "position": {
+        "x": 725,
+        "y": 58
+      },
+      "name": "active",
+      "frameId": "frame-hcs3ss"
+    },
+    {
+      "id": "transition-h8spyg",
+      "type": "transition",
+      "position": {
+        "x": 583,
+        "y": 75
+      },
+      "frameId": "frame-hcs3ss"
+    },
+    {
+      "id": "state-5k4zv2",
+      "type": "state",
+      "position": {
+        "x": 1125,
+        "y": 58
+      },
+      "name": "done",
+      "frameId": "frame-hcs3ss"
+    },
+    {
+      "id": "transition-01b1xx",
+      "type": "transition",
+      "position": {
+        "x": 983,
+        "y": 75
+      },
+      "frameId": "frame-hcs3ss"
+    },
+    {
+      "id": "transition-9l6chk",
+      "type": "transition",
+      "position": {
+        "x": 583,
+        "y": 275
+      },
+      "frameId": "frame-hcs3ss"
+    },
+    {
+      "id": "compare-ffzdyg",
+      "type": "compare",
+      "position": {
+        "x": 630.22,
+        "y": 571.81
+      },
+      "params": {
+        "epsilon": 1e-9
+      },
+      "frameId": "frame-art3vi"
+    },
+    {
+      "id": "timer-hqueer",
+      "type": "timer",
+      "position": {
+        "x": 364.43466774591013,
+        "y": 469.83546974182127
+      },
+      "initialOutputs": {
+        "out": 0
+      },
+      "frameId": "frame-art3vi"
+    },
+    {
+      "id": "noise-rbx2ib",
+      "type": "noise",
+      "position": {
+        "x": 224.92,
+        "y": 709.84
+      },
+      "params": {
+        "mode": 0,
+        "from": 10,
+        "to": 30
+      },
+      "frameId": "frame-art3vi"
+    },
+    {
+      "id": "state-kibk86",
+      "type": "state",
+      "position": {
+        "x": 540.2605597453949,
+        "y": -678.1882792957331
+      },
+      "name": "standby",
+      "frameId": "frame-fnkpqu"
+    },
+    {
+      "id": "start-kb8rxx",
+      "type": "start",
+      "position": {
+        "x": 398.26055974539486,
+        "y": -661.1882792957331
+      },
+      "name": "worker",
+      "frameId": "frame-fnkpqu"
+    },
+    {
+      "id": "state-7cxood",
+      "type": "state",
+      "position": {
+        "x": 935.5550762028433,
+        "y": -712.6956971158506
+      },
+      "name": "ready",
+      "frameId": "frame-fnkpqu",
+      "outputPorts": [
+        "out1",
+        "out2"
+      ]
+    },
+    {
+      "id": "transition-ziag3y",
+      "type": "transition",
+      "position": {
+        "x": 798.2605597453949,
+        "y": -661.1882792957331
+      },
+      "frameId": "frame-fnkpqu"
+    },
+    {
+      "id": "state-f3z7yb",
+      "type": "state",
+      "position": {
+        "x": 1340.2605597453949,
+        "y": -678.1882792957331
+      },
+      "name": "working",
+      "frameId": "frame-fnkpqu"
+    },
+    {
+      "id": "transition-ix8vlx",
+      "type": "transition",
+      "position": {
+        "x": 1198.2605597453949,
+        "y": -661.1882792957331
+      },
+      "frameId": "frame-fnkpqu"
+    },
+    {
+      "id": "noise-lvcvwr",
+      "type": "noise",
+      "position": {
+        "x": -143.54679672279337,
+        "y": -388.6394873662105
+      },
+      "params": {
+        "mode": 0,
+        "from": 5,
+        "to": 10
+      },
+      "frameId": "frame-3oh5h9"
+    },
+    {
+      "id": "state-auxy4v",
+      "type": "state",
+      "position": {
+        "x": -75,
+        "y": 58
+      },
+      "name": "init",
+      "frameId": "frame-hcs3ss"
+    },
+    {
+      "id": "transition-yjcsqb",
+      "type": "transition",
+      "position": {
+        "x": 183,
+        "y": 75
+      },
+      "frameId": "frame-hcs3ss"
+    },
+    {
+      "id": "select-0g5m3a",
+      "type": "select",
+      "position": {
+        "x": 118.23805679925485,
+        "y": -396.11075504302977
+      },
+      "frameId": "frame-3oh5h9"
+    },
+    {
+      "id": "select-xqwr0s",
+      "type": "select",
+      "position": {
+        "x": 397.6683229676302,
+        "y": -230.06123201652693
+      },
+      "frameId": "frame-3oh5h9",
+      "inputDefaults": {
+        "in1": -1
+      }
+    },
+    {
+      "id": "compare-ngoilz",
+      "type": "compare",
+      "position": {
+        "x": 883.1461264557729,
+        "y": -251.727384248843
+      },
+      "params": {
+        "epsilon": 1e-9,
+        "op": 4
+      },
+      "frameId": "frame-3oh5h9"
+    },
+    {
+      "id": "subtract-y8wx8y",
+      "type": "subtract",
+      "position": {
+        "x": -15.196296674035835,
+        "y": -232.10748577708756
+      },
+      "frameId": "frame-3oh5h9"
+    },
+    {
+      "id": "query-machine-atjnxp",
+      "type": "query-machine",
+      "position": {
+        "x": -113.81833593589249,
+        "y": 478.478888435465
+      },
+      "frameId": "frame-art3vi",
+      "machine": "job",
+      "name": "job state"
+    },
+    {
+      "id": "not-nm6ven",
+      "type": "not",
+      "position": {
+        "x": 99.30842117007472,
+        "y": 469.8254697418213
+      },
+      "frameId": "frame-art3vi"
+    },
+    {
+      "id": "timeline-ss3lga",
+      "type": "timeline",
+      "position": {
+        "x": 1683.1894784647739,
+        "y": 498.47518961345304
+      },
+      "inputPorts": [
+        "in1",
+        "in2"
+      ],
+      "params": {
+        "trueColor": 1483594,
+        "falseColor": 13358561
+      },
+      "frameId": "frame-bwrp2o"
+    },
+    {
+      "id": "query-machine-vtr9ou",
+      "type": "query-machine",
+      "position": {
+        "x": 1444.6837234433187,
+        "y": 385.86106663704413
+      },
+      "frameId": "frame-bwrp2o",
+      "machine": "worker",
+      "name": "worker state"
+    },
+    {
+      "id": "constant-gm8h5q",
+      "type": "constant",
+      "position": {
+        "x": 180.18788300768938,
+        "y": -229.3094365135039
+      },
+      "params": {
+        "value": -1
+      },
+      "frameId": "frame-3oh5h9"
+    },
+    {
+      "id": "transition-lmucdh",
+      "type": "transition",
+      "position": {
+        "x": 1192.9400024912466,
+        "y": -870.2530896801072
+      },
+      "frameId": "frame-fnkpqu"
+    },
+    {
+      "id": "inventory-i6xi5a",
+      "type": "inventory",
+      "position": {
+        "x": 498.24,
+        "y": -403.12
+      },
+      "initialOutputs": {
+        "stock": 0
+      },
+      "frameId": "frame-3oh5h9",
+      "params": {
+        "min": 0
+      },
+      "name": "job workload"
+    },
+    {
+      "id": "sum-doo3k5",
+      "type": "sum",
+      "position": {
+        "x": 308.24,
+        "y": -379.21
+      },
+      "inputPorts": [
+        "in1",
+        "in2"
+      ],
+      "frameId": "frame-3oh5h9"
+    },
+    {
+      "id": "timer-rzfg67",
+      "type": "timer",
+      "position": {
+        "x": -30.240823263275388,
+        "y": -726.6534964459115
+      },
+      "initialOutputs": {
+        "out": 0
+      },
+      "frameId": "frame-dxm9rh"
+    },
+    {
+      "id": "query-machine-w78l64",
+      "type": "query-machine",
+      "position": {
+        "x": -252.4808232632754,
+        "y": -773.4934964459117
+      },
+      "frameId": "frame-dxm9rh",
+      "machine": "worker"
+    },
+    {
+      "id": "not-dj1wuw",
+      "type": "not",
+      "position": {
+        "x": -140.2408232632754,
+        "y": -893.4934964459117
+      },
+      "frameId": "frame-dxm9rh"
+    },
+    {
+      "id": "compare-419gpm",
+      "type": "compare",
+      "position": {
+        "x": 76.82776658356306,
+        "y": -868.6542980051581
+      },
+      "params": {
+        "epsilon": 1e-9
+      },
+      "frameId": "frame-dxm9rh",
+      "inputDefaults": {
+        "in2": 5
+      }
+    },
+    {
+      "id": "transition-vqe1km",
+      "type": "transition",
+      "position": {
+        "x": 711.1232036317233,
+        "y": -833.2379942540429
+      },
+      "frameId": "frame-fnkpqu"
+    },
+    {
+      "id": "select-rs2he6",
+      "type": "select",
+      "position": {
+        "x": 1645.667637049337,
+        "y": -68.4283795801748
+      },
+      "frameId": "frame-6i5n0u"
+    },
+    {
+      "id": "plot-9s08xn",
+      "type": "plot",
+      "position": {
+        "x": 2045.667637049337,
+        "y": -37.428379580174806
+      },
+      "inputPorts": [
+        "in1"
+      ],
+      "frameId": "frame-6i5n0u",
+      "name": "jobs completed"
+    },
+    {
+      "id": "accumulator-65i3b5",
+      "type": "accumulator",
+      "position": {
+        "x": 1845.667637049337,
+        "y": -46.428379580174806
+      },
+      "inputPorts": [
+        "in1"
+      ],
+      "params": {
+        "scalar:in1": 1
+      },
+      "initialOutputs": {
+        "out": 0
+      },
+      "frameId": "frame-6i5n0u",
+      "name": "completed"
+    },
+    {
+      "id": "constant-6py1v7",
+      "type": "constant",
+      "position": {
+        "x": 1445.667637049337,
+        "y": -146.4283795801748
+      },
+      "params": {
+        "value": 1
+      },
+      "frameId": "frame-6i5n0u"
+    },
+    {
+      "id": "edge-nss17l",
+      "type": "edge",
+      "position": {
+        "x": 1445.667637049337,
+        "y": 53.571620419825194
+      },
+      "params": {
+        "mode": 0
+      },
+      "frameId": "frame-6i5n0u"
+    },
+    {
+      "id": "query-machine-dwhb4s",
+      "type": "query-machine",
+      "position": {
+        "x": 1444.3960094734211,
+        "y": 587.388860732899
+      },
+      "frameId": "frame-bwrp2o",
+      "machine": "job",
+      "name": "job state"
+    },
+    {
+      "id": "time-step-gtxdwb",
+      "type": "time-step",
+      "position": {
+        "x": 226.21,
+        "y": 589.84
+      },
+      "frameId": "frame-art3vi"
+    },
+    {
+      "id": "multiply-2d6kzi",
+      "type": "multiply",
+      "position": {
+        "x": 440.22,
+        "y": 609.89
+      },
+      "inputPorts": [
+        "in1",
+        "in2"
+      ],
+      "inputDefaults": {
+        "in1": 1,
+        "in2": 1
+      },
+      "frameId": "frame-art3vi"
+    },
+    {
+      "id": "plot-6egcdf",
+      "type": "plot",
+      "position": {
+        "x": 801.7806726039271,
+        "y": -385.42253732681274
+      },
+      "inputPorts": [
+        "in1"
+      ],
+      "frameId": "frame-3oh5h9",
+      "name": "Job work left"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-2-3xcl",
+      "from": {
+        "nodeId": "state-imrzhn",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-h8spyg",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-3-3xcl",
+      "from": {
+        "nodeId": "transition-h8spyg",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-g5uncy",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-5-5h63",
+      "from": {
+        "nodeId": "state-g5uncy",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-01b1xx",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-6-5h63",
+      "from": {
+        "nodeId": "transition-01b1xx",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-5k4zv2",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-7-5qye",
+      "from": {
+        "nodeId": "state-5k4zv2",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-9l6chk",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-9-7x6p",
+      "from": {
+        "nodeId": "compare-ffzdyg",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "transition-9l6chk",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-10-83hu",
+      "from": {
+        "nodeId": "timer-hqueer",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "compare-ffzdyg",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-13-9scx",
+      "from": {
+        "nodeId": "start-kb8rxx",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-kibk86",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-14-9vm5",
+      "from": {
+        "nodeId": "state-kibk86",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-ziag3y",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-15-9vm5",
+      "from": {
+        "nodeId": "transition-ziag3y",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-7cxood",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-16-ags5",
+      "from": {
+        "nodeId": "state-imrzhn",
+        "portId": "active"
+      },
+      "to": {
+        "nodeId": "transition-ziag3y",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-17-amwv",
+      "from": {
+        "nodeId": "state-7cxood",
+        "portId": "active"
+      },
+      "to": {
+        "nodeId": "transition-h8spyg",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-18-b079",
+      "from": {
+        "nodeId": "state-7cxood",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-ix8vlx",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-19-b079",
+      "from": {
+        "nodeId": "transition-ix8vlx",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-f3z7yb",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-21-djti",
+      "from": {
+        "nodeId": "state-auxy4v",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-yjcsqb",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-22-djti",
+      "from": {
+        "nodeId": "transition-yjcsqb",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-imrzhn",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-23-dmqw",
+      "from": {
+        "nodeId": "transition-9l6chk",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-auxy4v",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-24-drtw",
+      "from": {
+        "nodeId": "start-xh7yhz",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-auxy4v",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-25-dz12",
+      "from": {
+        "nodeId": "state-auxy4v",
+        "portId": "active"
+      },
+      "to": {
+        "nodeId": "transition-yjcsqb",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-28-eih9",
+      "from": {
+        "nodeId": "state-auxy4v",
+        "portId": "active"
+      },
+      "to": {
+        "nodeId": "select-0g5m3a",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-31-gvot",
+      "from": {
+        "nodeId": "state-g5uncy",
+        "portId": "active"
+      },
+      "to": {
+        "nodeId": "transition-ix8vlx",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-30-gpby",
+      "from": {
+        "nodeId": "state-f3z7yb",
+        "portId": "active"
+      },
+      "to": {
+        "nodeId": "select-xqwr0s",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-34-hpi7",
+      "from": {
+        "nodeId": "compare-ngoilz",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "transition-01b1xx",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-35-js82",
+      "from": {
+        "nodeId": "noise-lvcvwr",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "subtract-y8wx8y",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-37-jwb7",
+      "from": {
+        "nodeId": "subtract-y8wx8y",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "select-0g5m3a",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-39-mav8",
+      "from": {
+        "nodeId": "query-machine-atjnxp",
+        "portId": "done-active"
+      },
+      "to": {
+        "nodeId": "not-nm6ven",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-40-mc2w",
+      "from": {
+        "nodeId": "not-nm6ven",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "timer-hqueer",
+        "portId": "reset"
+      }
+    },
+    {
+      "id": "edge-43-nbe6",
+      "from": {
+        "nodeId": "constant-gm8h5q",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "select-xqwr0s",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-44-p80h",
+      "from": {
+        "nodeId": "state-f3z7yb",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-lmucdh",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-45-pb8n",
+      "from": {
+        "nodeId": "transition-lmucdh",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-7cxood",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-46-pkjv",
+      "from": {
+        "nodeId": "state-5k4zv2",
+        "portId": "active"
+      },
+      "to": {
+        "nodeId": "transition-lmucdh",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-47-qnki",
+      "from": {
+        "nodeId": "select-0g5m3a",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "sum-doo3k5",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-48-qokm",
+      "from": {
+        "nodeId": "select-xqwr0s",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "sum-doo3k5",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-49-qpcr",
+      "from": {
+        "nodeId": "sum-doo3k5",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "inventory-i6xi5a",
+        "portId": "flow"
+      }
+    },
+    {
+      "id": "edge-51-qsgo",
+      "from": {
+        "nodeId": "inventory-i6xi5a",
+        "portId": "stock"
+      },
+      "to": {
+        "nodeId": "compare-ngoilz",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-52-rx4w",
+      "from": {
+        "nodeId": "query-machine-w78l64",
+        "portId": "ready-active"
+      },
+      "to": {
+        "nodeId": "not-dj1wuw",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-53-rxys",
+      "from": {
+        "nodeId": "not-dj1wuw",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "timer-rzfg67",
+        "portId": "reset"
+      }
+    },
+    {
+      "id": "edge-54-s0qb",
+      "from": {
+        "nodeId": "timer-rzfg67",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "compare-419gpm",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-55-segm",
+      "from": {
+        "nodeId": "state-7cxood",
+        "portId": "out2"
+      },
+      "to": {
+        "nodeId": "transition-vqe1km",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-56-sfcy",
+      "from": {
+        "nodeId": "transition-vqe1km",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-kibk86",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-57-sh1e",
+      "from": {
+        "nodeId": "compare-419gpm",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "transition-vqe1km",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-61-tp9a",
+      "from": {
+        "nodeId": "select-rs2he6",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "accumulator-65i3b5",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-62-tq4i",
+      "from": {
+        "nodeId": "accumulator-65i3b5",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "plot-9s08xn",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-63-tuoq",
+      "from": {
+        "nodeId": "constant-6py1v7",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "select-rs2he6",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-66-udw1",
+      "from": {
+        "nodeId": "state-5k4zv2",
+        "portId": "active"
+      },
+      "to": {
+        "nodeId": "edge-nss17l",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-67-ugg2",
+      "from": {
+        "nodeId": "edge-nss17l",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "select-rs2he6",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-68-v09e",
+      "from": {
+        "nodeId": "query-machine-vtr9ou",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "timeline-ss3lga",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-69-v5eq",
+      "from": {
+        "nodeId": "query-machine-dwhb4s",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "timeline-ss3lga",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-70-z3zk",
+      "from": {
+        "nodeId": "noise-rbx2ib",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "multiply-2d6kzi",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-71-z4vc",
+      "from": {
+        "nodeId": "time-step-gtxdwb",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "multiply-2d6kzi",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-72-z5ws",
+      "from": {
+        "nodeId": "multiply-2d6kzi",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "compare-ffzdyg",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-73-27x8",
+      "from": {
+        "nodeId": "inventory-i6xi5a",
+        "portId": "stock"
+      },
+      "to": {
+        "nodeId": "plot-6egcdf",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-74-2dr3",
+      "from": {
+        "nodeId": "inventory-i6xi5a",
+        "portId": "stock"
+      },
+      "to": {
+        "nodeId": "subtract-y8wx8y",
+        "portId": "in2"
+      }
+    }
+  ],
+  "settings": {
+    "timeStep": 1,
+    "timeUnit": "h",
+    "duration": 96
+  },
+  "frames": [
+    {
+      "id": "frame-art3vi",
+      "position": {
+        "x": -124.48333268845454,
+        "y": 417.12389980247826
+      },
+      "size": {
+        "width": 945.4386898555385,
+        "height": 414.67159713813453
+      },
+      "name": "Cooldown until a new job"
+    },
+    {
+      "id": "frame-3oh5h9",
+      "position": {
+        "x": -207.99983538412198,
+        "y": -449.34309339523315
+      },
+      "size": {
+        "width": 1366.1641456547513,
+        "height": 362.2609413131868
+      },
+      "name": "job workload"
+    },
+    {
+      "id": "frame-bwrp2o",
+      "position": {
+        "x": 1396.788597947554,
+        "y": 314.00887792588037
+      },
+      "size": {
+        "width": 462.7129421234131,
+        "height": 466.63420832598786
+      },
+      "name": "State monitoring"
+    },
+    {
+      "id": "frame-hcs3ss",
+      "position": {
+        "x": -297.5091512026629,
+        "y": -17.537107229232788
+      },
+      "size": {
+        "width": 1625.195032817348,
+        "height": 367.23909816918604
+      },
+      "name": "job state machine"
+    },
+    {
+      "id": "frame-6i5n0u",
+      "position": {
+        "x": 1405.565510927816,
+        "y": -209.691942021047
+      },
+      "size": {
+        "width": 825.2654821335454,
+        "height": 377.73662371786486
+      },
+      "name": "count jobs completed"
+    },
+    {
+      "id": "frame-dxm9rh",
+      "position": {
+        "x": -273.41244477891814,
+        "y": -932.9567453680138
+      },
+      "size": {
+        "width": 541.8060092376581,
+        "height": 327.63757586479187
+      },
+      "name": "standby timer"
+    },
+    {
+      "id": "frame-fnkpqu",
+      "position": {
+        "x": 365.09842980218673,
+        "y": -926.9718021723456
+      },
+      "size": {
+        "width": 1202.4081338737233,
+        "height": 401.7973182812966
+      },
+      "name": "worker state machine"
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment-iqltbn",
+      "position": {
+        "x": -191.30013121135562,
+        "y": -275.2836515903473
+      },
+      "size": {
+        "width": 140,
+        "height": 90
+      },
+      "text": "Assign a random length/duration to the job"
+    },
+    {
+      "id": "comment-znrph8",
+      "position": {
+        "x": 19.927356719970703,
+        "y": 689.1645574569702
+      },
+      "size": {
+        "width": 140,
+        "height": 90
+      },
+      "text": "random cooldown"
+    }
+  ],
+  "name": "job worker system"
+}
