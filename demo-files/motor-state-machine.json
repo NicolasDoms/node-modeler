@@ -1,0 +1,998 @@
+{
+  "nodes": [
+    {
+      "id": "start-y1kfrt",
+      "type": "start",
+      "position": {
+        "x": 635.4029385243775,
+        "y": 738.320642138824
+      },
+      "name": "motor-state",
+      "frameId": "frame-h5syql"
+    },
+    {
+      "id": "state-ocvq5g",
+      "type": "state",
+      "position": {
+        "x": 805.3521236608317,
+        "y": 731.5081421817395
+      },
+      "name": "accelerating",
+      "frameId": "frame-h5syql"
+    },
+    {
+      "id": "transition-u1rcz9",
+      "type": "transition",
+      "position": {
+        "x": 930.3515817877342,
+        "y": 562.7838806380587
+      },
+      "frameId": "frame-h5syql"
+    },
+    {
+      "id": "state-g5vwbq",
+      "type": "state",
+      "position": {
+        "x": 1023.2421236608317,
+        "y": 745.0481421817394
+      },
+      "name": "coasting",
+      "frameId": "frame-h5syql"
+    },
+    {
+      "id": "transition-xsuoq7",
+      "type": "transition",
+      "position": {
+        "x": 1193.2701466719434,
+        "y": 581.102141963015
+      },
+      "frameId": "frame-h5syql"
+    },
+    {
+      "id": "state-s5lqyk",
+      "type": "state",
+      "position": {
+        "x": 1259.700589895132,
+        "y": 744.3981711519809
+      },
+      "name": "braking",
+      "frameId": "frame-h5syql"
+    },
+    {
+      "id": "transition-6igpin",
+      "type": "transition",
+      "position": {
+        "x": 1428.174545857124,
+        "y": 597.8616218728639
+      },
+      "frameId": "frame-h5syql"
+    },
+    {
+      "id": "state-o0f0vo",
+      "type": "state",
+      "position": {
+        "x": 1498.4239456622927,
+        "y": 746.0621539227068
+      },
+      "name": "stopped",
+      "frameId": "frame-h5syql"
+    },
+    {
+      "id": "transition-gvitd5",
+      "type": "transition",
+      "position": {
+        "x": 1142.5257233617594,
+        "y": 930.6812198413463
+      },
+      "frameId": "frame-h5syql"
+    },
+    {
+      "id": "constant-461r84",
+      "type": "constant",
+      "position": {
+        "x": -1126.8755675400898,
+        "y": -198.64571773747593
+      },
+      "params": {
+        "value": 1
+      },
+      "frameId": "frame-41jt5i"
+    },
+    {
+      "id": "attach-units-8uh3u1",
+      "type": "attach-units",
+      "position": {
+        "x": -366.6462967567513,
+        "y": -347.39430969880806
+      },
+      "unit": "m",
+      "frameId": "frame-vt8qtc"
+    },
+    {
+      "id": "divide-5wcoqa",
+      "type": "divide",
+      "position": {
+        "x": -107.8424143895827,
+        "y": -358.88382753331825
+      },
+      "inputDefaults": {
+        "in2": 1
+      },
+      "frameId": "frame-vt8qtc"
+    },
+    {
+      "id": "divide-g1u2vl",
+      "type": "divide",
+      "position": {
+        "x": 140.6930737390794,
+        "y": -323.9656184573905
+      },
+      "inputDefaults": {
+        "in2": 1
+      },
+      "frameId": "frame-vt8qtc",
+      "name": "Acceleration"
+    },
+    {
+      "id": "attach-units-n7mg1o",
+      "type": "attach-units",
+      "position": {
+        "x": -374.04242082276323,
+        "y": -216.12997278173134
+      },
+      "unit": "s",
+      "frameId": "frame-vt8qtc"
+    },
+    {
+      "id": "select-rtfadz",
+      "type": "select",
+      "position": {
+        "x": -913.901707908517,
+        "y": -59.555029135641234
+      },
+      "frameId": "frame-41jt5i"
+    },
+    {
+      "id": "constant-8ei8sz",
+      "type": "constant",
+      "position": {
+        "x": -1168.758988691523,
+        "y": -60.87096313553775
+      },
+      "params": {
+        "value": -3
+      },
+      "frameId": "frame-41jt5i"
+    },
+    {
+      "id": "select-lhtgl6",
+      "type": "select",
+      "position": {
+        "x": -720.9843076002144,
+        "y": 34.64064009035792
+      },
+      "frameId": "frame-41jt5i"
+    },
+    {
+      "id": "or-04ex5u",
+      "type": "or",
+      "position": {
+        "x": -963.3577588331245,
+        "y": 190.74557478274073
+      },
+      "frameId": "frame-41jt5i"
+    },
+    {
+      "id": "query-machine-15f7tu",
+      "type": "query-machine",
+      "position": {
+        "x": -1298.4860821182447,
+        "y": 112.76872138649014
+      },
+      "frameId": "frame-41jt5i",
+      "machine": "motor-state"
+    },
+    {
+      "id": "integrator-jt66qp",
+      "type": "integrator",
+      "position": {
+        "x": 1038.3849500851334,
+        "y": -523.3617529462801
+      },
+      "name": "Velocity"
+    },
+    {
+      "id": "integrator-shfd6s",
+      "type": "integrator",
+      "position": {
+        "x": 1351.9880426884338,
+        "y": -523.3424843208013
+      },
+      "name": "Position"
+    },
+    {
+      "id": "plot-r3gwfw",
+      "type": "plot",
+      "position": {
+        "x": 956.5017999597621,
+        "y": -662.0585581291489
+      },
+      "inputPorts": [
+        "in1",
+        "in2"
+      ],
+      "name": "Acceleration"
+    },
+    {
+      "id": "plot-i37j6a",
+      "type": "plot",
+      "position": {
+        "x": 1300.885423409898,
+        "y": -644.2646977129662
+      },
+      "inputPorts": [
+        "in1"
+      ],
+      "name": "Speed"
+    },
+    {
+      "id": "plot-wqs9ss",
+      "type": "plot",
+      "position": {
+        "x": 1563.5634334424394,
+        "y": -527.7924092145622
+      },
+      "inputPorts": [
+        "in1"
+      ],
+      "name": "Position"
+    },
+    {
+      "id": "query-machine-25jogd",
+      "type": "query-machine",
+      "position": {
+        "x": 616.2763435504312,
+        "y": 851.3973936140756
+      },
+      "frameId": "frame-h5syql",
+      "machine": "motor-state"
+    },
+    {
+      "id": "timeline-v2ihyl",
+      "type": "timeline",
+      "position": {
+        "x": 827.6718392655312,
+        "y": 929.9090249789806
+      },
+      "inputPorts": [
+        "in1"
+      ],
+      "params": {
+        "trueColor": 1483594,
+        "falseColor": 13358561
+      },
+      "frameId": "frame-h5syql",
+      "name": "Motor states"
+    },
+    {
+      "id": "constant-t8dt9k",
+      "type": "constant",
+      "position": {
+        "x": -371.1915441441088,
+        "y": -96.00074820937152
+      },
+      "params": {
+        "value": 1
+      },
+      "frameId": "frame-vt8qtc"
+    },
+    {
+      "id": "compare-yi3erl",
+      "type": "compare",
+      "position": {
+        "x": 1368.9349002836825,
+        "y": -3.376694665988907
+      },
+      "params": {
+        "epsilon": 1e-9
+      },
+      "frameId": "frame-f4d6vg",
+      "inputDefaults": {
+        "in2": 10
+      }
+    },
+    {
+      "id": "gain-dm1vir",
+      "type": "gain",
+      "position": {
+        "x": 902.7990117709019,
+        "y": -177.19818996385698
+      },
+      "params": {
+        "gain": 0.05
+      },
+      "frameId": "frame-e8ax21"
+    },
+    {
+      "id": "subtract-pkw9qk",
+      "type": "subtract",
+      "position": {
+        "x": 740.5493376269908,
+        "y": -516.63905007974
+      },
+      "name": "Acceleration with drag"
+    },
+    {
+      "id": "divide-4pvef2",
+      "type": "divide",
+      "position": {
+        "x": 901.5247361084766,
+        "y": -30.355866243269702
+      },
+      "inputDefaults": {
+        "in2": 1
+      },
+      "frameId": "frame-e8ax21"
+    },
+    {
+      "id": "compare-kqxzyz",
+      "type": "compare",
+      "position": {
+        "x": 1402.421253490895,
+        "y": 138.6234197141975
+      },
+      "params": {
+        "epsilon": 1e-9,
+        "op": 2
+      },
+      "frameId": "frame-f4d6vg",
+      "inputDefaults": {
+        "in2": 1
+      }
+    },
+    {
+      "id": "compare-q2umyz",
+      "type": "compare",
+      "position": {
+        "x": 1632.091253490895,
+        "y": 46.063419714197515
+      },
+      "params": {
+        "epsilon": 1e-9,
+        "op": 2
+      },
+      "frameId": "frame-f4d6vg",
+      "inputDefaults": {
+        "in2": 9
+      }
+    },
+    {
+      "id": "constant-v9ehhr",
+      "type": "constant",
+      "position": {
+        "x": 497.20565732002433,
+        "y": -26.32367385550606
+      },
+      "params": {
+        "value": 1
+      },
+      "frameId": "frame-e8ax21"
+    },
+    {
+      "id": "attach-units-adap01",
+      "type": "attach-units",
+      "position": {
+        "x": 703.0445833963848,
+        "y": -22.560335902283256
+      },
+      "unit": "s",
+      "frameId": "frame-e8ax21"
+    },
+    {
+      "id": "compare-q0uuk8",
+      "type": "compare",
+      "position": {
+        "x": 1657.641253490895,
+        "y": 188.06341971419752
+      },
+      "params": {
+        "epsilon": 0.03,
+        "op": 4
+      },
+      "frameId": "frame-f4d6vg"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1-cfwa",
+      "from": {
+        "nodeId": "start-y1kfrt",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-ocvq5g",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-2-d5d8",
+      "from": {
+        "nodeId": "state-ocvq5g",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-u1rcz9",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-3-dak2",
+      "from": {
+        "nodeId": "transition-u1rcz9",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-g5vwbq",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-4-dwix",
+      "from": {
+        "nodeId": "state-g5vwbq",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-xsuoq7",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-5-dzms",
+      "from": {
+        "nodeId": "transition-xsuoq7",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-s5lqyk",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-6-e9gy",
+      "from": {
+        "nodeId": "state-s5lqyk",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-6igpin",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-7-f8ok",
+      "from": {
+        "nodeId": "transition-6igpin",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-o0f0vo",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-8-fk1v",
+      "from": {
+        "nodeId": "state-o0f0vo",
+        "portId": "out1"
+      },
+      "to": {
+        "nodeId": "transition-gvitd5",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-9-fl1r",
+      "from": {
+        "nodeId": "transition-gvitd5",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "state-ocvq5g",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-11-gj47",
+      "from": {
+        "nodeId": "attach-units-8uh3u1",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "divide-5wcoqa",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-12-gkm1",
+      "from": {
+        "nodeId": "divide-5wcoqa",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "divide-g1u2vl",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-13-gr4n",
+      "from": {
+        "nodeId": "attach-units-n7mg1o",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "divide-5wcoqa",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-14-gs27",
+      "from": {
+        "nodeId": "attach-units-n7mg1o",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "divide-g1u2vl",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-15-h5l9",
+      "from": {
+        "nodeId": "constant-461r84",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "select-rtfadz",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-17-hjdt",
+      "from": {
+        "nodeId": "constant-8ei8sz",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "select-rtfadz",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-19-hvqf",
+      "from": {
+        "nodeId": "select-lhtgl6",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "attach-units-8uh3u1",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-20-i6va",
+      "from": {
+        "nodeId": "or-04ex5u",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "select-lhtgl6",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-21-ihgu",
+      "from": {
+        "nodeId": "query-machine-15f7tu",
+        "portId": "coasting-active"
+      },
+      "to": {
+        "nodeId": "or-04ex5u",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-22-iixs",
+      "from": {
+        "nodeId": "query-machine-15f7tu",
+        "portId": "stopped-active"
+      },
+      "to": {
+        "nodeId": "or-04ex5u",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-18-hu5f",
+      "from": {
+        "nodeId": "select-rtfadz",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "select-lhtgl6",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-23-iu1u",
+      "from": {
+        "nodeId": "query-machine-15f7tu",
+        "portId": "accelerating-active"
+      },
+      "to": {
+        "nodeId": "select-rtfadz",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-26-l2ax",
+      "from": {
+        "nodeId": "divide-g1u2vl",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "plot-r3gwfw",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-27-l80k",
+      "from": {
+        "nodeId": "integrator-jt66qp",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "plot-i37j6a",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-28-lakc",
+      "from": {
+        "nodeId": "integrator-shfd6s",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "plot-wqs9ss",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-29-mhtp",
+      "from": {
+        "nodeId": "query-machine-25jogd",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "timeline-v2ihyl",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-30-n9bl",
+      "from": {
+        "nodeId": "constant-t8dt9k",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "attach-units-n7mg1o",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-31-nt3z",
+      "from": {
+        "nodeId": "integrator-jt66qp",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "compare-yi3erl",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-32-o4w2",
+      "from": {
+        "nodeId": "compare-yi3erl",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "transition-u1rcz9",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-36-qg3g",
+      "from": {
+        "nodeId": "integrator-jt66qp",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "integrator-shfd6s",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-37-qjr0",
+      "from": {
+        "nodeId": "integrator-jt66qp",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "gain-dm1vir",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-39-shjb",
+      "from": {
+        "nodeId": "divide-g1u2vl",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "subtract-pkw9qk",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-40-sj4w",
+      "from": {
+        "nodeId": "subtract-pkw9qk",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "integrator-jt66qp",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-41-slj4",
+      "from": {
+        "nodeId": "subtract-pkw9qk",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "plot-r3gwfw",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-42-tdcb",
+      "from": {
+        "nodeId": "gain-dm1vir",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "divide-4pvef2",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-44-tf8f",
+      "from": {
+        "nodeId": "divide-4pvef2",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "subtract-pkw9qk",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-45-wpxf",
+      "from": {
+        "nodeId": "integrator-jt66qp",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "compare-kqxzyz",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-46-xihh",
+      "from": {
+        "nodeId": "compare-kqxzyz",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "transition-6igpin",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-47-xszu",
+      "from": {
+        "nodeId": "integrator-jt66qp",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "compare-q2umyz",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-50-z11k",
+      "from": {
+        "nodeId": "compare-q2umyz",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "transition-xsuoq7",
+        "portId": "cond"
+      }
+    },
+    {
+      "id": "edge-51-7ayo",
+      "from": {
+        "nodeId": "constant-v9ehhr",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "attach-units-adap01",
+        "portId": "in"
+      }
+    },
+    {
+      "id": "edge-52-7h6p",
+      "from": {
+        "nodeId": "attach-units-adap01",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "divide-4pvef2",
+        "portId": "in2"
+      }
+    },
+    {
+      "id": "edge-55-gzf8",
+      "from": {
+        "nodeId": "integrator-jt66qp",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "compare-q0uuk8",
+        "portId": "in1"
+      }
+    },
+    {
+      "id": "edge-56-h160",
+      "from": {
+        "nodeId": "compare-q0uuk8",
+        "portId": "out"
+      },
+      "to": {
+        "nodeId": "transition-gvitd5",
+        "portId": "cond"
+      }
+    }
+  ],
+  "settings": {
+    "timeStep": 0.2,
+    "timeUnit": "s",
+    "duration": 100
+  },
+  "frames": [
+    {
+      "id": "frame-41jt5i",
+      "position": {
+        "x": -1319.3843464263337,
+        "y": -254.8233510781356
+      },
+      "size": {
+        "width": 778.4816159199254,
+        "height": 567.5214537571446
+      },
+      "name": "motor acceleration based on state"
+    },
+    {
+      "id": "frame-vt8qtc",
+      "position": {
+        "x": -403.81525859113026,
+        "y": -411.0614540654133
+      },
+      "size": {
+        "width": 722.5949841063702,
+        "height": 415.98884056703537
+      },
+      "name": "assemble physically accurate acceleration"
+    },
+    {
+      "id": "frame-e8ax21",
+      "position": {
+        "x": 454.4041616527684,
+        "y": -251.07594506370515
+      },
+      "size": {
+        "width": 652.7332119708153,
+        "height": 338.6445594220786
+      },
+      "name": "Drag"
+    },
+    {
+      "id": "frame-h5syql",
+      "position": {
+        "x": 576.885439061909,
+        "y": 464.79134796997823
+      },
+      "size": {
+        "width": 1124.4209529114596,
+        "height": 585.5561001657406
+      },
+      "name": "Motor state machine"
+    },
+    {
+      "id": "frame-f4d6vg",
+      "position": {
+        "x": 1323.6616362100176,
+        "y": -97.85035688850621
+      },
+      "size": {
+        "width": 520.2724686721631,
+        "height": 413.63560277457873
+      },
+      "name": "State transition logic"
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment-rmd18l",
+      "position": {
+        "x": -14.335194509869325,
+        "y": -179.8708590060778
+      },
+      "size": {
+        "width": 140,
+        "height": 90
+      },
+      "text": "m/(s^2)"
+    },
+    {
+      "id": "comment-f8pe0n",
+      "position": {
+        "x": 1591.3088626582175,
+        "y": -59.40329362824559
+      },
+      "size": {
+        "width": 222.5423812493682,
+        "height": 90
+      },
+      "text": "start acceleration when speed ~= 0\nstop acceleration when speed > 10\nstart braking when speed drops < 9\nstop braking when speed drops < 1"
+    },
+    {
+      "id": "comment-x8uihj",
+      "position": {
+        "x": 619.4479097480362,
+        "y": 566.7494306657463
+      },
+      "size": {
+        "width": 213.94723127409816,
+        "height": 98.80181884765625
+      },
+      "text": "accelerate -> coast (no acceleration, only drag) -> brake -> stop -> restart"
+    },
+    {
+      "id": "comment-k4qwus",
+      "position": {
+        "x": 583.2430597126513,
+        "y": -167.39308552675357
+      },
+      "size": {
+        "width": 140,
+        "height": 90
+      },
+      "text": "calculate a drag factor that grows with speed"
+    }
+  ],
+  "name": "motor-state-machine"
+}
