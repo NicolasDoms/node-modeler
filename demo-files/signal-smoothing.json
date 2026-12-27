@@ -1,0 +1,65 @@
+{
+  "name": "Signal smoothing (demo)",
+  "settings": {
+    "timeStep": 1,
+    "timeUnit": "s",
+    "duration": 100
+  },
+  "nodes": [
+    {
+      "id": "demo-noise",
+      "type": "noise",
+      "name": "raw signal",
+      "position": { "x": 120, "y": 240 },
+      "params": { "mode": 0, "from": -1, "to": 1 }
+    },
+    {
+      "id": "demo-filter",
+      "type": "moving-average",
+      "name": "low-pass filter",
+      "position": { "x": 380, "y": 240 },
+      "inputPorts": ["in"],
+      "params": { "window": 5 }
+    },
+    {
+      "id": "demo-plot",
+      "type": "plot",
+      "name": "raw vs smoothed",
+      "position": { "x": 660, "y": 180 },
+      "inputPorts": ["in1", "in2"]
+    }
+  ],
+  "edges": [
+    {
+      "id": "demo-e1",
+      "from": { "nodeId": "demo-noise", "portId": "out" },
+      "to": { "nodeId": "demo-filter", "portId": "in" }
+    },
+    {
+      "id": "demo-e2",
+      "from": { "nodeId": "demo-filter", "portId": "out" },
+      "to": { "nodeId": "demo-plot", "portId": "in1" }
+    },
+    {
+      "id": "demo-e3",
+      "from": { "nodeId": "demo-noise", "portId": "out" },
+      "to": { "nodeId": "demo-plot", "portId": "in2" }
+    }
+  ],
+  "frames": [
+    {
+      "id": "demo-frame",
+      "name": "The filter",
+      "position": { "x": 350, "y": 160 },
+      "size": { "width": 260, "height": 200 }
+    }
+  ],
+  "comments": [
+    {
+      "id": "demo-comment",
+      "text": "Try it: select the low-pass filter and widen its window — the output gets smoother but lags further behind the raw signal.",
+      "position": { "x": 120, "y": 420 },
+      "size": { "width": 280, "height": 140 }
+    }
+  ]
+}
